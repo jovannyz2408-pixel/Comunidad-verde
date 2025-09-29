@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Comunidad Verde — Transformando residuos en oportunidades</title>
+  <meta name="description" content="Modelo de negocio inclusivo Comunidad Verde: recolección y transformación de residuos con participación de productores vulnerables. Colorido, inclusivo y profesional." />
+  <style>
+    :root {
+      --bg:#e0f7e9;
+      --fg:#0b3d2e;
+      --accent:#2a8f6e;
+      --muted:#444;
+      --focus:3px solid #ffbf47;
+      --card-bg:#ffffff;
+    }
+    [data-contrast="high"]{--bg:#000;--fg:#fff;--accent:#ffbf47}
+    html{font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;line-height:1.5;background:var(--bg);color:var(--fg)}
+    body{margin:0;padding:0}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    header{background:linear-gradient(180deg,var(--accent),#1f7d5c);color:#fff;padding:1rem}
+    .container{max-width:1200px;margin:0 auto;padding:1rem}
+    nav{display:flex;gap:1rem;align-items:center}
+    .logo{font-weight:700;font-size:1.5rem}
+    .menu{margin-left:auto;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+    .btn{background:#fff;color:var(--accent);border-radius:12px;padding:.6rem 1rem;border:none;cursor:pointer;font-weight:600;transition:.3s}
+    .btn:hover{background:#f0f0f0;transform:scale(1.05)}
+    .hero{display:grid;grid-template-columns:1fr;gap:1rem;align-items:center;padding:3rem 0;background:linear-gradient(90deg,#a8e6cf,#dcedc1)}
+    .hero h1{font-size:2.5rem;margin:0;color:#145a32}
+    .hero p{font-size:1.2rem;color:#145a32}
+    .hero img{width:100%;border-radius:20px;box-shadow:0 6px 20px rgba(0,0,0,0.2)}
+    .grid{display:grid;gap:1.5rem}
+    @media(min-width:900px){.hero{grid-template-columns:1fr 500px}.cards{grid-template-columns:repeat(3,1fr)}.grid-2{grid-template-columns:1fr 1fr}}
+    .card{background:var(--card-bg);padding:1.5rem;border-radius:15px;box-shadow:0 4px 15px rgba(0,0,0,.1);transition:.4s;overflow:hidden}
+    .card img{border-radius:15px 15px 0 0;max-height:200px;object-fit:cover;}
+    .card h3{margin-top:.8rem;color:var(--accent)}
+    .card p{color:var(--muted)}
+    .card:hover{transform:translateY(-5px);box-shadow:0 8px 25px rgba(0,0,0,.2)}
+    footer{background:#f4f7f6;padding:2rem;margin-top:3rem;font-size:.9rem;color:var(--muted)}
+    .impact{display:flex;gap:1.5rem;flex-wrap:wrap;margin:3rem 0}
+    .impact .stat{background:#a8e6cf;padding:1.5rem;border-radius:15px;min-width:180px;text-align:center;font-weight:600;color:#145a32;box-shadow:0 4px 15px rgba(0,0,0,.15)}
+    section{margin:3rem 0}
+    form input, form textarea{width:100%;padding:.6rem;border-radius:8px;border:1px solid #ccc;margin-top:.3rem}
+    form button{margin-top:1rem}
+    a:focus,button:focus,input:focus,select:focus,textarea:focus{outline:none;box-shadow:var(--focus)}
+    .skip{position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden}
+    .skip:focus{left:0;top:0;width:auto;height:auto;padding:.5rem;background:#000;color:#fff;z-index:999}
+  </style>
+</head>
+<body>
+  <a href="#contenido" class="skip">Saltar al contenido principal</a>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">🌱 Comunidad Verde</div>
+        <div class="menu">
+          <a href="#quienes">Quiénes somos</a>
+          <a href="#modelo">Modelo inclusivo</a>
+          <a href="#como">Cómo funciona</a>
+          <a href="#impacto">Impacto</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#involucrate">Involúcrate</a>
+          <a href="#contacto">Contacto</a>
+          <button class="btn">Únete</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido" class="container">
+    <section class="hero">
+      <div>
+        <h1>Transformando residuos en oportunidades</h1>
+        <p>Un modelo inclusivo que combina innovación, inclusión social y cuidado ambiental.</p>
+        <button class="btn">Conoce más</button>
+      </div>
+      <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=900&q=80" alt="Personas reciclando en comunidad" />
+    </section>
+
+    <section id="quienes" class="grid-2">
+      <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=80" alt="Equipo de trabajo colaborando" />
+      <div>
+        <h2>Quiénes somos</h2>
+        <p>Comunidad Verde busca crear un impacto real en comunidades vulnerables mediante la transformación de residuos en oportunidades económicas y sociales. Contamos con un equipo profesional y comprometido que trabaja con ética y creatividad para mejorar la vida de los participantes.</p>
+      </div>
+    </section>
+
+    <section id="modelo" class="grid-2">
+      <img src="https://images.unsplash.com/photo-1581091215368-6b1c6d94634b?auto=format&fit=crop&w=800&q=80" alt="Modelo inclusivo" />
+      <div>
+        <h2>Modelo de negocio inclusivo</h2>
+        <p>El modelo combina:</p>
+        <ul>
+          <li><strong>Inclusión social:</strong> Capacitación y oportunidades de empleo para familias vulnerables.</li>
+          <li><strong>Economía circular:</strong> Residuos transformados en productos útiles y sostenibles.</li>
+          <li><strong>Impacto ambiental:</strong> Reducción de residuos y cuidado del entorno.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="como" class="cards grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1601584116975-1a3bfc7d6f61?auto=format&fit=crop&w=400&q=80" alt="Recolección de residuos" />
+        <h3>Recolección</h3>
+        <p>Familias reciben pago justo y se integran en un sistema de recolección eficiente y seguro.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1581578017424-f9690f7c47e9?auto=format&fit=crop&w=400&q=80" alt="Transformación de materiales" />
+        <h3>Transformación</h3>
+        <p>Los residuos se convierten en materiales reciclables y productos creativos para la comunidad.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1521747116042-5a810fda9664?auto=format&fit=crop&w=400&q=80" alt="Distribución de productos" />
+        <h3>Distribución</h3>
+        <p>Productos reciclados llegan a hogares, empresas e instituciones, cerrando el ciclo de sostenibilidad.</p>
+      </div>
+    </section>
+
+    <section id="impacto" class="impact">
+      <div class="stat"><strong>+500</strong><br /> Familias beneficiadas</div>
+      <div class="stat"><strong>+250t</strong><br /> Residuos transformados</div>
+      <div class="stat"><strong>+150</strong><br /> Empleos verdes generados</div>
+      <div class="stat"><strong>20</strong><br /> Municipios aliados</div>
+    </section>
+
+    <section id="proyectos" class="cards grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1604328698692-c5cbbb6a52b3?auto=format&fit=crop&w=400&q=80" alt="Proyecto comunitario" />
+        <h3>Capacitación comunitaria</h3>
+        <p>50 familias capacitadas en técnicas de gestión de residuos y reciclaje.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=400&q=80" alt="Empleo verde en talleres" />
+        <h3>Empleos verdes</h3>
+        <p>Generación de 150 puestos de trabajo en talleres de transformación sustentable.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1528825871115-3581a5387919?auto=format&fit=crop&w=400&q=80" alt="Producto reciclado final" />
+        <h3>Mobiliario reciclado</h3>
+        <p>Producción de mobiliario reciclado para escuelas y espacios públicos.</p>
+      </div>
+    </section>
+
+    <section id="involucrate">
+      <h2>Involúcrate</h2>
+      <p>Participa como voluntario, colaborador o donante. Tu apoyo ayuda a construir una comunidad más inclusiva y sustentable.</p>
+      <form>
+        <label for="nombre">Nombre:</label><br>
+        <input type="text" id="nombre" name="nombre" /><br><br>
+        <label for="email">Correo electrónico:</label><br>
+        <input type="email" id="email" name="email" /><br><br>
+        <label for="mensaje">Mensaje:</label><br>
+        <textarea id="mensaje" name="mensaje" rows="3"></textarea><br><br>
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Comunidad Verde. Todos los derechos reservados.</p>
+      <p><a href="#">Política de privacidad</a> | <a href="#">Accesibilidad</a></p>
+    </div>
+  </footer>
+</body>
+</html>
